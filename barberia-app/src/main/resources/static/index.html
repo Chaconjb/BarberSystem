@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Barbería</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/index.global.min.css" rel="stylesheet">
+  <link href="/css/app.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Sidebar -->
+<nav class="sidebar" id="sidebar">
+  <div class="brand">
+    <i class="bi bi-scissors"></i>
+    <span>BarberSys</span>
+  </div>
+  <ul class="nav flex-column pt-2">
+    <li class="nav-item">
+      <a class="nav-link" href="#" data-page="dashboard">
+        <i class="bi bi-speedometer2"></i> Dashboard
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" data-page="appointments">
+        <i class="bi bi-calendar-check"></i> Citas
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" data-page="clients">
+        <i class="bi bi-people"></i> Clientes
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" data-page="employees">
+        <i class="bi bi-person-badge"></i> Empleados
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" data-page="services">
+        <i class="bi bi-scissors"></i> Servicios
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" data-page="reports">
+        <i class="bi bi-bar-chart-line"></i> Reportes
+      </a>
+    </li>
+  </ul>
+  <div class="mt-auto p-3 border-top border-secondary">
+    <small class="text-muted d-block mb-1" id="sidebarUser"></small>
+    <a href="#" class="nav-link text-danger p-0" id="logoutBtn">
+      <i class="bi bi-box-arrow-left"></i> Cerrar sesión
+    </a>
+  </div>
+</nav>
+
+<!-- Main -->
+<div class="main-content">
+  <div class="topbar">
+    <button class="btn btn-sm btn-outline-secondary d-md-none" id="sidebarToggle">
+      <i class="bi bi-list"></i>
+    </button>
+    <h6 class="mb-0 fw-bold" id="pageTitle">Dashboard</h6>
+    <div class="ms-auto d-flex align-items-center gap-2">
+      <span class="badge bg-warning text-dark" id="topbarUser"></span>
+    </div>
+  </div>
+  <div class="page-content" id="pageContent">
+    <!-- Contenido dinámico -->
+  </div>
+</div>
+
+<!-- Modal genérico -->
+<div class="modal fade" id="appModal" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="appModalTitle"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="appModalBody"></div>
+      <div class="modal-footer" id="appModalFooter"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/index.global.min.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/pages/dashboard.js"></script>
+<script src="/js/pages/appointments.js"></script>
+<script src="/js/pages/clients.js"></script>
+<script src="/js/pages/employees.js"></script>
+<script src="/js/pages/services.js"></script>
+<script src="/js/pages/reports.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

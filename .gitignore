@@ -1,0 +1,20 @@
+# Maven
+barberia-app/target/
+barberia-app/.mvn/wrapper/maven-wrapper.jar
+
+# Base de datos H2 (datos locales)
+barberia-app/data/
+
+# Logs
+barberia-app/logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
